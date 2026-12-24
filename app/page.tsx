@@ -31,6 +31,9 @@ export default function Home() {
           <Link href="/resume" className={iconLink}>
             View Résumé
           </Link>
+          <Link href="/blog" className={iconLink}>
+            Read the Blog
+          </Link>
           {resume.links.map((link) => {
             const Icon = linkIcons[link.label];
             return (
