@@ -21,11 +21,11 @@ export default function ResumePage() {
   return (
     <main className="flex-1">
       <div className={pageContainer}>
-        <header>
-          <h1 className="text-3xl font-semibold tracking-tight">{resume.name}</h1>
+        <header className="text-center">
+          <h1 className="font-serif text-4xl font-medium">{resume.name}</h1>
           <p className="mt-1 text-lg text-foreground/70">{resume.title}</p>
 
-          <div className={`mt-4 flex flex-wrap items-center gap-x-4 gap-y-2 ${metaText}`}>
+          <div className={`mt-4 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 ${metaText}`}>
             <a
               href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(resume.location)}`}
               target="_blank"
@@ -39,7 +39,7 @@ export default function ResumePage() {
             </a>
           </div>
 
-          <div className={`mt-2 flex flex-wrap items-center gap-x-4 gap-y-2 ${metaText}`}>
+          <div className={`mt-4 flex flex-wrap items-center justify-center gap-x-8 gap-y-4 ${metaText}`}>
             <a href="/Zachery_Pipes_Resume.pdf" download className={iconLink}>
               <DownloadIcon className="size-4" />
               Resume
@@ -75,7 +75,7 @@ export default function ResumePage() {
                     {job.role} · {job.organization}
                   </h3>
                   <span className={metaText}>
-                    {job.start} — {job.end}
+                    {job.start} – {job.end}
                   </span>
                 </div>
                 <p className={metaText}>{job.location}</p>
@@ -107,7 +107,7 @@ export default function ResumePage() {
                     </a>
                   </h3>
                   <span className={metaText}>
-                    {project.start} — {project.end}
+                    {project.start} – {project.end}
                   </span>
                 </div>
                 <p className={metaText}>
@@ -134,7 +134,7 @@ export default function ResumePage() {
                     {edu.degree} · {edu.school}
                   </h3>
                   <span className={metaText}>
-                    {edu.start} — {edu.end}
+                    {edu.start} – {edu.end}
                   </span>
                 </div>
                 <p className={metaText}>GPA: {edu.gpa}</p>

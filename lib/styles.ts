@@ -6,10 +6,10 @@ export const pageContainer = "mx-auto max-w-5xl px-6 py-16 sm:px-10";
 export const textLink =
   "underline decoration-transparent underline-offset-4 transition-colors hover:decoration-accent";
 
-export const iconLink = `inline-flex items-center gap-1.5 ${textLink}`;
+export const iconLink =
+  "inline-flex items-center gap-1.5 underline decoration-accent underline-offset-6 hover:decoration-2";
 
-export const sectionDivider =
-  "mt-12 border-t border-black/8 pt-8 dark:border-white/[.145]";
+export const sectionDivider = "mt-12 border-t border-rule pt-8";
 
 export const metaText = "text-sm text-foreground/60";
 

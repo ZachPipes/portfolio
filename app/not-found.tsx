@@ -4,11 +4,11 @@ export default function NotFound() {
   return (
     <main className="flex flex-1 flex-col items-center justify-center px-6 text-center">
       <p className="text-sm font-medium text-foreground/60">404</p>
-      <h1 className="mt-2 text-2xl font-semibold tracking-tight">
+      <h1 className="mt-2 font-serif text-2xl font-medium">
         Page not found
       </h1>
       <p className="mt-2 text-foreground/70">
-        The page you're looking for doesn't exist or has moved.
+        The page you&apos;re looking for doesn&apos;t exist or has moved.
       </p>
       <Link
         href="/"

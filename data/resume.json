@@ -28,7 +28,7 @@
       "role": "Software Engineer",
       "organization": "Vortice Avionics",
       "location": "Rolla, MO",
-      "start": "Apri 2026",
+      "start": "Apr 2026",
       "end": "Present",
       "bullets": [
         "Developed C++ software for a UAV platform, contributing through code review and testing",
@@ -46,7 +46,7 @@
       "bullets": [
         "Processed and shipped packages to destinations across the United States",
         "Trained new employees on store procedures and best practices",
-        "Provided excellent customer service through answering questions, resolving issues, and providing solutions tailored to customer needs,"
+        "Provided excellent customer service through answering questions, resolving issues, and providing solutions tailored to customer needs"
       ]
     }
   ],
@@ -61,7 +61,7 @@
         "Implemented 26 CUDA kernels accelerating 5 probability distributions and vector utilities, with a streaming executor that splits large inputs across 4 concurrent CUDA streams",
         "Built the pybind11/NumPy wrapper layer between C++ and Python, releasing the GIL during computation and managing GPU memory through self-freeing buffer objects that are allocated once and reused across calls, replacing manual cleanup on six separate error paths",
         "Achieved up to 57x speedup over SciPy with the C++ CPU backend alone, with CUDA kernels adding a further 2.5x over the CPU path on large inputs",
-        "Automated cross-platform wheel builds for Linux, macOS (x86_64/arm), and Windows across Python 3.10--3.14, with trusted-publishing releases to PyPI and a CI check that catches type-stub drift against a CUDA build"
+        "Automated cross-platform wheel builds for Linux, macOS (x86_64/arm), and Windows across Python 3.10–3.14, with trusted-publishing releases to PyPI and a CI check that catches type-stub drift against a CUDA build"
       ]
     }
   ],
