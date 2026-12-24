@@ -9,6 +9,9 @@ updates:
       # Remove once eslint-config-next supports TypeScript 7
       - dependency-name: typescript
         versions: [">=7"]
+      # Keep in step with the Node version the site runs on
+      - dependency-name: "@types/node"
+        versions: [">=25"]
     groups:
       minor-and-patch:
         update-types:
