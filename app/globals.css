@@ -2,23 +2,20 @@
 
 :root {
   color-scheme: dark;
-  --background: #0a0a0a;
-  --foreground: #ededed;
-  --surface: oklch(0.2 0 0);
-
-  /* Accent — change this to re-theme the whole site. */
-  --accent: oklch(0.72 0.19 152); /* green */
-  --accent-foreground: oklch(0.145 0 0);
+  --background: #15201a;
+  --foreground: #f1eee2;
+  --accent: #cdb06a;
+  --rule: #46584a;
+  --moss: #6f9a72;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --color-surface: var(--surface);
   --color-accent: var(--accent);
-  --color-accent-foreground: var(--accent-foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-rule: var(--rule);
+  --font-sans: var(--font-source-sans);
+  --font-serif: var(--font-lora);
 }
 
 body {
@@ -37,17 +34,17 @@ body::before {
   background:
     radial-gradient(
       ellipse 900px 600px at 20% -10%,
-      color-mix(in oklch, var(--accent) 20%, transparent),
+      color-mix(in oklch, var(--moss) 20%, transparent),
       transparent 60%
     ),
     radial-gradient(
       ellipse 700px 500px at 100% 15%,
-      color-mix(in oklch, var(--accent) 12%, transparent),
+      color-mix(in oklch, var(--moss) 12%, transparent),
       transparent 60%
     ),
     radial-gradient(
       ellipse 800px 600px at 10% 100%,
-      color-mix(in oklch, var(--accent) 10%, transparent),
+      color-mix(in oklch, var(--moss) 10%, transparent),
       transparent 65%
     );
   background-repeat: no-repeat;

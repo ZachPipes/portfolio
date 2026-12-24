@@ -1,7 +1,7 @@
 import Link from "next/link";
 import resume from "@/data/resume.json";
 import { GitHubMark, LinkedInMark } from "@/components/icons";
-import { iconLink, pageContainer, textLink } from "@/lib/styles";
+import { iconLink, pageContainer } from "@/lib/styles";
 
 const linkIcons: Record<string, React.ComponentType<{ className?: string }>> = {
   GitHub: GitHubMark,
@@ -11,25 +11,25 @@ const linkIcons: Record<string, React.ComponentType<{ className?: string }>> = {
 export default function Home() {
   return (
     <main className="flex-1">
-      <div className={`flex min-h-[70vh] flex-col justify-center ${pageContainer}`}>
-        <div className="flex items-center gap-2">
-          <span className="h-3 w-1 rounded-full bg-accent" />
-          <p className="text-sm font-medium tracking-wide text-foreground/60 uppercase">
-            {resume.title}
-          </p>
-        </div>
-
-        <h1 className="mt-4 text-5xl font-semibold tracking-tight sm:text-6xl">
+      <div
+        className={`flex min-h-[70vh] flex-col items-center justify-center text-center ${pageContainer}`}
+      >
+        <h1 className="font-serif text-5xl font-medium sm:text-6xl">
           {resume.name}
         </h1>
+        <p className="mt-2 text-foreground/70">
+          {resume.title} · {resume.location}
+        </p>
 
-        <p className="mt-6 max-w-5xl text-lg leading-relaxed text-foreground/70">
+        <span className="mt-6 h-0.5 w-12 bg-accent" />
+
+        <p className="mt-6 max-w-2xl text-lg leading-relaxed text-foreground/80">
           {resume.summary}
         </p>
 
-        <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-2 text-sm">
-          <Link href="/resume" className={textLink}>
-            View Resume
+        <div className="mt-8 flex flex-wrap items-center justify-center gap-x-10 gap-y-4">
+          <Link href="/resume" className={iconLink}>
+            View Résumé
           </Link>
           {resume.links.map((link) => {
             const Icon = linkIcons[link.label];
